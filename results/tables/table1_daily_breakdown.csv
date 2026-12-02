@@ -1,0 +1,9 @@
+file,raw_rows,removed_inf,removed_nan_only,removed_total,clean_rows,benign_rows,attack_rows,split_role
+Monday-WorkingHours.pcap_ISCX.csv,529918,437,0,437,529481,529481,0,Train (80%) / Val (20%)
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,264,0,264,445645,431813,13832,Held-Out Test
+Wednesday-workingHours.pcap_ISCX.csv,692703,1297,0,1297,691406,439683,251723,Held-Out Test
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,135,0,135,170231,168051,2180,Held-Out Test
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,207,0,207,288395,288359,36,Held-Out Test
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,122,0,122,190911,188955,1956,Held-Out Test
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,371,0,371,286096,127292,158804,Held-Out Test
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,34,0,34,225711,97686,128025,Held-Out Test

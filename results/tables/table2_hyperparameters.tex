@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\caption{Architecture and training hyperparameter specification for reproducibility.}
+\label{tab:hyperparams}
+\begin{tabular}{ll}
+\toprule
+Hyperparameter / Component & Value \\
+\midrule
+Preprocessing & Signed log1p + Min-Max Scaling [0, 1] (fit on Train only) + [0, 1] clipping \\
+Input Dimension (after removing 10 constant features) & 68 \\
+Encoder Dense Layers & 128 -> 64 (ReLU, He Normal, BatchNorm, Dropout=0.4) \\
+Bottleneck Layer & 32 (Swish, He Normal) \\
+Cross-Feature Transformer Block & T=8 tokens, d\_model=32, heads=4, FFN=64 (GELU), Residual + LayerNorm \\
+Decoder Dense Layers & 64 -> 128 (ReLU, He Normal, BatchNorm, Dropout=0.4) \\
+Output Layer & 68 (Sigmoid, Glorot/Xavier Uniform) \\
+Parameters (Total / Trainable) & 49,000 / 48,232 \\
+Dropout Rate (Encoder/Decoder | Attention/FFN) & 0.4 (ablation: 0.0, 0.2) | 0.1 \\
+Hybrid Loss Weights (lambda\_1, lambda\_2, lambda\_3) & (0.5, 0.3, 0.2), eps=1e-08 \\
+Optimizer \& Initial Learning Rate & Adam (beta1=0.9, beta2=0.999), lr=0.0005 \\
+LR Schedule \& Early Stopping & ReduceLROnPlateau(factor=0.5, patience=4) | EarlyStopping(val\_loss, patience=10) \\
+Batch Size \& Max Epochs & 512 | 50 \\
+Unsupervised Threshold Calibration & Validation normal 95th quantile + Adaptive EWMA/MAD (alpha=0.01, k=3.0) \\
+Random Seed & 42 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\caption{Per-class detection recall across all 14 unseen attack types in the held-out CIC-IDS2017 test set (Tuesday--Friday).}
+\label{tab:per_class}
+\begin{tabular}{lrrrrrr}
+\toprule
+Attack\_Class & Support & Mean\_L2\_Score & TF\_AE\_Fixed\_Rec & TF\_AE\_Adapt\_Rec & Vanilla\_AE\_Rec & VAE\_Rec \\
+\midrule
+DoS Hulk & 230124 & 0.907 & 0.702 & 0.647 & 0.702 & 0.685 \\
+PortScan & 158804 & 1.473 & 1.000 & 0.996 & 1.000 & 0.999 \\
+DDoS & 128025 & 0.823 & 0.913 & 0.813 & 0.998 & 0.921 \\
+DoS GoldenEye & 10293 & 0.746 & 0.872 & 0.803 & 0.891 & 0.813 \\
+FTP-Patator & 7935 & 0.647 & 0.870 & 0.303 & 0.998 & 0.998 \\
+SSH-Patator & 5897 & 0.423 & 0.511 & 0.190 & 0.198 & 0.430 \\
+DoS slowloris & 5796 & 1.059 & 0.994 & 0.970 & 0.993 & 0.986 \\
+DoS Slowhttptest & 5499 & 0.884 & 0.971 & 0.926 & 0.967 & 0.965 \\
+Bot & 1956 & 0.470 & 0.628 & 0.273 & 0.628 & 0.624 \\
+Web Attack - Brute Force & 1507 & 0.286 & 0.070 & 0.044 & 0.049 & 0.048 \\
+Web Attack - XSS & 652 & 0.268 & 0.034 & 0.005 & 0.028 & 0.028 \\
+Infiltration & 36 & 1.201 & 0.944 & 0.861 & 0.944 & 0.944 \\
+Web Attack - SQL Injection & 21 & 0.428 & 0.476 & 0.000 & 0.429 & 0.333 \\
+Heartbleed & 11 & 1.650 & 1.000 & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

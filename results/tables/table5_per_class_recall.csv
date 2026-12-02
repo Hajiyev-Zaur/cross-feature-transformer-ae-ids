@@ -1,0 +1,15 @@
+Attack_Class,Support,Mean_L2_Score,TF_AE_Fixed_Rec,TF_AE_Adapt_Rec,Vanilla_AE_Rec,VAE_Rec
+DoS Hulk,230124,0.907,0.702,0.647,0.702,0.685
+PortScan,158804,1.473,1.0,0.996,1.0,0.999
+DDoS,128025,0.823,0.913,0.813,0.998,0.921
+DoS GoldenEye,10293,0.746,0.872,0.803,0.891,0.813
+FTP-Patator,7935,0.647,0.87,0.303,0.998,0.998
+SSH-Patator,5897,0.423,0.511,0.19,0.198,0.43
+DoS slowloris,5796,1.059,0.994,0.97,0.993,0.986
+DoS Slowhttptest,5499,0.884,0.971,0.926,0.967,0.965
+Bot,1956,0.47,0.628,0.273,0.628,0.624
+Web Attack - Brute Force,1507,0.286,0.07,0.044,0.049,0.048
+Web Attack - XSS,652,0.268,0.034,0.005,0.028,0.028
+Infiltration,36,1.201,0.944,0.861,0.944,0.944
+Web Attack - SQL Injection,21,0.428,0.476,0.0,0.429,0.333
+Heartbleed,11,1.65,1.0,1.0,1.0,1.0

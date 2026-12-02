@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\caption{Real-time single-flow latency (ms) and mini-batch throughput (flows/s) benchmark on GPU and CPU.}
+\label{tab:realtime}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Model & Device & Params & Disk\_KB & Infer\_Mean\_ms & E2E\_Mean\_ms & E2E\_P95\_ms & E2E\_P99\_ms & TP\_B1\_fps & TP\_B512\_fps & TP\_B2048\_fps \\
+\midrule
+Transformer-AE (Proposed) & GPU & 49000 & 694.400000 & 1.874000 & 2.351000 & 2.709000 & 2.923000 & 567 & 239804 & 550736 \\
+Vanilla AE & GPU & 39908 & 533.300000 & 1.254000 & 1.754000 & 1.936000 & 2.140000 & 856 & 380098 & 1147939 \\
+VAE & GPU & 41988 & 565.200000 & 1.258000 & 1.751000 & 1.946000 & 2.078000 & 804 & 370576 & 1148682 \\
+Transformer-AE (Proposed) & CPU & 49000 & 694.400000 & 1.020000 & 1.372000 & 1.532000 & 1.692000 & 994 & 54128 & 70597 \\
+Vanilla AE & CPU & 39908 & 533.300000 & 0.664000 & 1.010000 & 1.156000 & 1.344000 & 1528 & 254336 & 517109 \\
+VAE & CPU & 41988 & 565.200000 & 0.670000 & 0.997000 & 1.164000 & 1.278000 & 1731 & 260344 & 544816 \\
+\bottomrule
+\end{tabular}
+\end{table}

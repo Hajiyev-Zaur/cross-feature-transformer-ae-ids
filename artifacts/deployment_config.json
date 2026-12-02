@@ -1,0 +1,9 @@
+{
+  "fixed_threshold_val95": 0.471274,
+  "val_median": 0.13862629234790802,
+  "val_mad": 0.0687614381313324,
+  "theoretical_max_l2": 8.2462,
+  "test_normal_median_l2": 0.1957,
+  "test_attack_median_l2": 1.0242,
+  "test_max_observed_l2": 2.8691
+}

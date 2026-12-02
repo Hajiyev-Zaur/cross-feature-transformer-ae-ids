@@ -1,0 +1,4 @@
+Split,Benign,Attack,Total,Attack_Ratio_Pct
+Training (Monday first 80%),423584,0,423584,0.0
+Validation (Monday last 20%),105897,0,105897,0.0
+Held-Out Test (Tue-Fri),1741839,556556,2298395,24.21

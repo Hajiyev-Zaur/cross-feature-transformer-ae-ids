@@ -1,0 +1,7 @@
+Model,Threshold,Anom_Prec,Anom_Rec,Anom_F1,Norm_F1,ROC_AUC,PR_AUC
+"Transformer-AE (Proposed, Fixed Val95)",0.4713,0.612,0.842,0.709,0.882,0.908,0.701
+"Transformer-AE (Proposed, Adaptive EWMA-MAD)",0.6433,0.734,0.781,0.757,0.919,0.908,0.701
+Vanilla Autoencoder (MSE),0.4375,0.636,0.86,0.731,0.893,0.899,0.708
+Variational Autoencoder (VAE),0.5221,0.665,0.837,0.741,0.903,0.927,0.722
+Isolation Forest,0.0296,0.545,0.505,0.524,0.855,0.852,0.516
+One-Class SVM (Nystroem-SGD),0.0004,0.483,0.151,0.231,0.854,0.751,0.456

@@ -1,0 +1,12 @@
+Ablation_Axis,Configuration,Anom_Prec,Anom_Rec,Anom_F1,ROC_AUC,PR_AUC
+Architecture,"w/o Cross-Feature Attention (Hybrid, d=0.4)",0.648,0.837,0.731,0.882,0.638
+Architecture,w/ Cross-Feature Attention (Full Proposed),0.612,0.842,0.709,0.908,0.701
+Loss Function,"MSE Only (lambda = 1.0, 0.0, 0.0)",0.571,0.857,0.685,0.902,0.665
+Loss Function,"MAE Only (lambda = 0.0, 1.0, 0.0)",0.709,0.62,0.661,0.916,0.72
+Loss Function,"MSE + MAE (lambda = 0.5, 0.5, 0.0)",0.645,0.806,0.717,0.883,0.651
+Loss Function,"Hybrid: MSE + MAE + Cosine (0.5, 0.3, 0.2)",0.612,0.842,0.709,0.908,0.701
+Regularization,Dense Dropout = 0.0,0.543,0.856,0.664,0.88,0.656
+Regularization,Dense Dropout = 0.2,0.56,0.845,0.674,0.894,0.679
+Regularization,Dense Dropout = 0.4 (Proposed),0.612,0.842,0.709,0.908,0.701
+Thresholding,Fixed Validation 95th Quantile,0.612,0.842,0.709,0.908,0.701
+Thresholding,Adaptive Gated EWMA-MAD,0.734,0.781,0.757,0.908,0.701

@@ -1,0 +1,79 @@
+Feature,Status,Train_Min,Train_Max
+Destination Port,Retained,0.0,65534.0
+Flow Duration,Retained,-1.0,119999984.0
+Total Fwd Packets,Retained,1.0,219759.0
+Total Backward Packets,Retained,0.0,291922.0
+Total Length of Fwd Packets,Retained,0.0,1323378.0
+Total Length of Bwd Packets,Retained,0.0,655453056.0
+Fwd Packet Length Max,Retained,0.0,23360.0
+Fwd Packet Length Min,Retained,0.0,2293.0
+Fwd Packet Length Mean,Retained,0.0,4638.92333984375
+Fwd Packet Length Std,Retained,0.0,7125.5966796875
+Bwd Packet Length Max,Retained,0.0,13140.0
+Bwd Packet Length Min,Retained,0.0,2146.0
+Bwd Packet Length Mean,Retained,0.0,2976.32177734375
+Bwd Packet Length Std,Retained,0.0,2728.55908203125
+Flow Bytes/s,Retained,-12000000.0,2071000064.0
+Flow Packets/s,Retained,-2000000.0,3000000.0
+Flow IAT Mean,Retained,-1.0,119748208.0
+Flow IAT Std,Retained,0.0,84800264.0
+Flow IAT Max,Retained,-1.0,119999736.0
+Flow IAT Min,Retained,-14.0,119748208.0
+Fwd IAT Total,Retained,0.0,119999984.0
+Fwd IAT Mean,Retained,0.0,119987024.0
+Fwd IAT Std,Retained,0.0,84602928.0
+Fwd IAT Max,Retained,0.0,119999872.0
+Fwd IAT Min,Retained,0.0,119987024.0
+Bwd IAT Total,Retained,0.0,119999640.0
+Bwd IAT Mean,Retained,0.0,119974144.0
+Bwd IAT Std,Retained,0.0,84418016.0
+Bwd IAT Max,Retained,0.0,119974144.0
+Bwd IAT Min,Retained,0.0,119974144.0
+Fwd PSH Flags,Retained,0.0,1.0
+Bwd PSH Flags,Removed (Zero-Variance in Train),0.0,0.0
+Fwd URG Flags,Removed (Zero-Variance in Train),0.0,0.0
+Bwd URG Flags,Removed (Zero-Variance in Train),0.0,0.0
+Fwd Header Length,Retained,-1929350016.0,4644908.0
+Bwd Header Length,Retained,-167770496.0,5838440.0
+Fwd Packets/s,Retained,0.0,3000000.0
+Bwd Packets/s,Retained,0.0,2000000.0
+Min Packet Length,Retained,0.0,1330.0
+Max Packet Length,Retained,0.0,23360.0
+Packet Length Mean,Retained,0.0,2456.0
+Packet Length Std,Retained,0.0,4414.54736328125
+Packet Length Variance,Retained,0.0,19488226.0
+FIN Flag Count,Retained,0.0,1.0
+SYN Flag Count,Retained,0.0,1.0
+RST Flag Count,Retained,0.0,1.0
+PSH Flag Count,Retained,0.0,1.0
+ACK Flag Count,Retained,0.0,1.0
+URG Flag Count,Retained,0.0,1.0
+CWE Flag Count,Removed (Zero-Variance in Train),0.0,0.0
+ECE Flag Count,Retained,0.0,1.0
+Down/Up Ratio,Retained,0.0,12.0
+Average Packet Size,Retained,0.0,3684.0
+Avg Fwd Segment Size,Retained,0.0,4638.92333984375
+Avg Bwd Segment Size,Retained,0.0,2976.32177734375
+Fwd Header Length.1,Retained,-1929350016.0,4644908.0
+Fwd Avg Bytes/Bulk,Removed (Zero-Variance in Train),0.0,0.0
+Fwd Avg Packets/Bulk,Removed (Zero-Variance in Train),0.0,0.0
+Fwd Avg Bulk Rate,Removed (Zero-Variance in Train),0.0,0.0
+Bwd Avg Bytes/Bulk,Removed (Zero-Variance in Train),0.0,0.0
+Bwd Avg Packets/Bulk,Removed (Zero-Variance in Train),0.0,0.0
+Bwd Avg Bulk Rate,Removed (Zero-Variance in Train),0.0,0.0
+Subflow Fwd Packets,Retained,1.0,219759.0
+Subflow Fwd Bytes,Retained,0.0,1323378.0
+Subflow Bwd Packets,Retained,0.0,291922.0
+Subflow Bwd Bytes,Retained,0.0,655453056.0
+Init_Win_bytes_forward,Retained,-1.0,65535.0
+Init_Win_bytes_backward,Retained,-1.0,65535.0
+act_data_pkt_fwd,Retained,0.0,213557.0
+min_seg_size_forward,Retained,-83885312.0,93.0
+Active Mean,Retained,0.0,101659664.0
+Active Std,Retained,0.0,64349504.0
+Active Max,Retained,0.0,101659664.0
+Active Min,Retained,0.0,101659664.0
+Idle Mean,Retained,0.0,119999736.0
+Idle Std,Retained,0.0,75145024.0
+Idle Max,Retained,0.0,119999736.0
+Idle Min,Retained,0.0,119999736.0

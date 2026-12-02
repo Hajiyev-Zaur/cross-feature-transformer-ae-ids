@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\caption{Held-out test performance comparison against unsupervised baselines on CIC-IDS2017 (Tuesday--Friday).}
+\label{tab:baselines}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Threshold & Anom\_Prec & Anom\_Rec & Anom\_F1 & Norm\_F1 & ROC\_AUC & PR\_AUC \\
+\midrule
+Transformer-AE (Proposed, Fixed Val95) & 0.471 & 0.612 & 0.842 & 0.709 & 0.882 & 0.908 & 0.701 \\
+Transformer-AE (Proposed, Adaptive EWMA-MAD) & 0.643 & 0.734 & 0.781 & 0.757 & 0.919 & 0.908 & 0.701 \\
+Vanilla Autoencoder (MSE) & 0.438 & 0.636 & 0.860 & 0.731 & 0.893 & 0.899 & 0.708 \\
+Variational Autoencoder (VAE) & 0.522 & 0.665 & 0.837 & 0.741 & 0.903 & 0.927 & 0.722 \\
+Isolation Forest & 0.030 & 0.545 & 0.505 & 0.524 & 0.855 & 0.852 & 0.516 \\
+One-Class SVM (Nystroem-SGD) & 0.000 & 0.483 & 0.151 & 0.231 & 0.854 & 0.751 & 0.456 \\
+\bottomrule
+\end{tabular}
+\end{table}

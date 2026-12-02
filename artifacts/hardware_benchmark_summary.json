@@ -1,0 +1,89 @@
+{
+  "hardware": {
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python_version": "3.13.16",
+    "tensorflow_version": "2.21.0",
+    "num_gpus": 2
+  },
+  "benchmark_rows": [
+    {
+      "Model": "Transformer-AE (Proposed)",
+      "Device": "GPU",
+      "Params": 49000,
+      "Disk_KB": 694.4,
+      "Infer_Mean_ms": 1.874,
+      "E2E_Mean_ms": 2.351,
+      "E2E_P95_ms": 2.709,
+      "E2E_P99_ms": 2.923,
+      "TP_B1_fps": 567,
+      "TP_B512_fps": 239804,
+      "TP_B2048_fps": 550736
+    },
+    {
+      "Model": "Vanilla AE",
+      "Device": "GPU",
+      "Params": 39908,
+      "Disk_KB": 533.3,
+      "Infer_Mean_ms": 1.254,
+      "E2E_Mean_ms": 1.754,
+      "E2E_P95_ms": 1.936,
+      "E2E_P99_ms": 2.14,
+      "TP_B1_fps": 856,
+      "TP_B512_fps": 380098,
+      "TP_B2048_fps": 1147939
+    },
+    {
+      "Model": "VAE",
+      "Device": "GPU",
+      "Params": 41988,
+      "Disk_KB": 565.2,
+      "Infer_Mean_ms": 1.258,
+      "E2E_Mean_ms": 1.751,
+      "E2E_P95_ms": 1.946,
+      "E2E_P99_ms": 2.078,
+      "TP_B1_fps": 804,
+      "TP_B512_fps": 370576,
+      "TP_B2048_fps": 1148682
+    },
+    {
+      "Model": "Transformer-AE (Proposed)",
+      "Device": "CPU",
+      "Params": 49000,
+      "Disk_KB": 694.4,
+      "Infer_Mean_ms": 1.02,
+      "E2E_Mean_ms": 1.372,
+      "E2E_P95_ms": 1.532,
+      "E2E_P99_ms": 1.692,
+      "TP_B1_fps": 994,
+      "TP_B512_fps": 54128,
+      "TP_B2048_fps": 70597
+    },
+    {
+      "Model": "Vanilla AE",
+      "Device": "CPU",
+      "Params": 39908,
+      "Disk_KB": 533.3,
+      "Infer_Mean_ms": 0.664,
+      "E2E_Mean_ms": 1.01,
+      "E2E_P95_ms": 1.156,
+      "E2E_P99_ms": 1.344,
+      "TP_B1_fps": 1528,
+      "TP_B512_fps": 254336,
+      "TP_B2048_fps": 517109
+    },
+    {
+      "Model": "VAE",
+      "Device": "CPU",
+      "Params": 41988,
+      "Disk_KB": 565.2,
+      "Infer_Mean_ms": 0.67,
+      "E2E_Mean_ms": 0.997,
+      "E2E_P95_ms": 1.164,
+      "E2E_P99_ms": 1.278,
+      "TP_B1_fps": 1731,
+      "TP_B512_fps": 260344,
+      "TP_B2048_fps": 544816
+    }
+  ]
+}
